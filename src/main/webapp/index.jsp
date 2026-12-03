@@ -9,7 +9,7 @@
 	<h1 style="color: grey; font-size: 40px;" align="center">WE ARE DONE WITH CI/CD PIPELINES </h1>
     <h1 style="color: green; font-size: 40px;" align="center">WE ARE USING NEW JENKINS AND TOMCAT</h1>
 <h3 style="color: green; font-size: 40px;" align="center">WElCOME TO SIVA TOMCAT</h3>
-<h6 style="color: red; font-size: 40px;" align="center">WElCOME </h6>
+<h6 style="color: red; font-size: 40px;" align="center">WELCOME </h6>
 	
 	
 	
