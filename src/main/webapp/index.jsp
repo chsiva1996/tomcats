@@ -9,7 +9,7 @@
 	<h1 style="color: grey; font-size: 40px;" align="center">WE ARE DONE WITH CI/CD PIPELINES </h1>
     <h1 style="color: green; font-size: 40px;" align="center">WE ARE USING NEW JENKINS AND TOMCAT</h1>
 
-<!-- Slides text once and stops -->
+<!-- continuously scrolls text -->
 <marquee behavior="scroll" direction="left" h3 style="skyblue; font size: 40px;"align="center">DEVOPS</marquee>
 
 <!-- Continuously scrolls text -->
